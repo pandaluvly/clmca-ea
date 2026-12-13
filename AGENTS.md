@@ -19,7 +19,7 @@ Các block luật đang bật: CORE + CODE + TRADING
 - Checkpoint: chỉ ở `.ai/CHECKPOINT-YYYY-MM-DD.md`, commit + push `origin/main`; bàn giao kèm lệnh `git show origin/main:…` đã tự chạy thử (RULES §C1c).
 - Rủi ro 🔴 (production / schema / tiền / auth / xóa data / deploy) → **DỪNG, xin Panda duyệt.**
 
-- Code: No spec → no code. Trước merge chạy lint/typecheck/build/test.
+- Code: No spec → no code. Trước merge: lint/typecheck/test HẸP trên máy, việc nặng qua `/Users/panda/Dev/panda-os/scripts/heavy-lock.sh`; cấm `next build`/`docker build` trên Mac — build = CI xanh (RULES §E4).
 - Trading: Mặc định DRY_RUN/PAPER trước khi LIVE; bắt buộc có Stop-Loss, Max Daily Loss, Kill Switch; API Key cấm quyền rút tiền.
 
 <!-- PANDA-OS:END -->
